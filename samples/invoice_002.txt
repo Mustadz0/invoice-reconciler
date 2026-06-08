@@ -1,0 +1,23 @@
+INVOICE
+
+CloudHost Inc
+789 Data Center Road
+San Francisco, CA 94105
+
+Invoice: INV-CLD-2026-001
+Date: 2026-01-17
+Due: 2026-02-16
+
+Bill To:
+Acme Corp
+456 Industrial Blvd
+New York, NY 10002
+
+Service                  Period          Amount
+Cloud Hosting - Basic    Jan 2026        $250.00
+SSL Certificate          Annual          $49.99
+Domain Renewal           Annual          $0.00
+
+Total: $299.99
+
+Thank you for your business!

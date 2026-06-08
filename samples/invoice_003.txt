@@ -1,0 +1,21 @@
+INVOICE
+
+Creative Design Agency
+321 Art Street
+Los Angeles, CA 90001
+
+Invoice Number: INV-DESIGN-2026-001
+Date Issued: 2026-01-19
+Payment Due: 2026-02-18
+
+To: Acme Corp
+
+Description                       Amount
+Logo Design (3 concepts)          $2,000.00
+Brand Guidelines PDF              $500.00
+
+Subtotal: $2,500.00
+Tax: $0.00
+Total: $2,500.00
+
+Payment: Bank Transfer

@@ -1,0 +1,25 @@
+INVOICE
+
+Office Supplies Co
+123 Business Avenue, Suite 400
+New York, NY 10001
+
+Invoice #: INV-2024-001
+Date: 2026-01-14
+Due Date: 2026-02-13
+
+Bill To:
+Acme Corp
+456 Industrial Blvd
+New York, NY 10002
+
+Item                  Qty    Unit Price    Total
+Premium Paper A4       10      $45.00      $450.00
+Toner Cartridge         5      $120.00     $600.00
+Office Pens (Box)      20      $10.00      $200.00
+
+Subtotal: $1,250.00
+Tax (0%): $0.00
+Total Due: $1,250.00
+
+Payment Terms: Net 30
